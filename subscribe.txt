@@ -1,6 +1,6 @@
 vless://812803a8-b432-44cd-b33d-88e449acebcc@148.135.118.230:9527?encryption=mlkem768x25519plus.native.0rtt.sboUpcGvRIOrDsWcYygzLoA5DP0dqroI67x-5KFPx2U&security=none&type=httpupgrade&path=%2F#httpupgrade
 vless://f344ee9c-0804-46bd-8c35-b2e2e89734c9@jerry3.cc.cd:443?type=ws&encryption=none&path=%2F&host=jerry3.cc.cd&security=tls&fp=chrome&alpn=http%2F1.1&sni=jerry3.cc.cd#xhttp
-vless://f344ee9c-0804-46bd-8c35-b2e2e89734c9@162.159.198.1:443?type=ws&encryption=none&path=%2F&host=jerry3.cc.cd&security=tls&fp=chrome&alpn=http%2F1.1&sni=jerry3.cc.cd##Gslege优选 Speed | 12-05 18:30 | BestCF.pages.dev
-vless://f344ee9c-0804-46bd-8c35-b2e2e89734c9@172.64.229.145:443?type=ws&encryption=none&path=%2F&host=jerry3.cc.cd&security=tls&fp=chrome&alpn=http%2F1.1&sni=jerry3.cc.cd##Gslege优选 | 【测速 Nodes】36.15MB/s | 172.64.229.145
-vless://f344ee9c-0804-46bd-8c35-b2e2e89734c9@172.64.229.108:443?type=ws&encryption=none&path=%2F&host=jerry3.cc.cd&security=tls&fp=chrome&alpn=http%2F1.1&sni=jerry3.cc.cd##Gslege优选 | 【测速 Nodes】28.15MB/s | 172.64.229.108
+vless://f344ee9c-0804-46bd-8c35-b2e2e89734c9@162.159.198.1:443?type=ws&encryption=none&path=%2F&host=jerry3.cc.cd&security=tls&fp=chrome&alpn=http%2F1.1&sni=jerry3.cc.cd##Gslege优选 Speed | 12-07 03:00 | BestCF.pages.dev
+vless://f344ee9c-0804-46bd-8c35-b2e2e89734c9@172.64.229.79:443?type=ws&encryption=none&path=%2F&host=jerry3.cc.cd&security=tls&fp=chrome&alpn=http%2F1.1&sni=jerry3.cc.cd##Gslege优选 | 【测速 Nodes】35.96MB/s | 172.64.229.79
+vless://f344ee9c-0804-46bd-8c35-b2e2e89734c9@172.64.229.129:443?type=ws&encryption=none&path=%2F&host=jerry3.cc.cd&security=tls&fp=chrome&alpn=http%2F1.1&sni=jerry3.cc.cd##Gslege优选 | 【测速 Nodes】27.02MB/s | 172.64.229.129
 vless://f344ee9c-0804-46bd-8c35-b2e2e89734c9@162.159.197.1:443?type=ws&encryption=none&path=%2F&host=jerry3.cc.cd&security=tls&fp=chrome&alpn=http%2F1.1&sni=jerry3.cc.cd##Gslege优选 | 分享免费优选网 BestCF.pages.dev
